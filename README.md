@@ -1,4 +1,4 @@
-# Desafio Técnico — IUUPI
+# Desafio Técnico de Ruby on Rails — IUUPI
 
 Este repositório contém um desafio técnico para avaliação de conhecimento na vaga de desenvolvedor na **IUUPI**.
 
@@ -17,11 +17,11 @@ O time deve:
 - Ter **no máximo 6 pokémons**.
 
 ## Entrega
-- **Data limite:** até **meia-noite do sábado 14/03/26**.
+- **Data limite:** até **meia-noite do segunda-feira 24/08/26**.
 - Você deve **fazer um fork** deste repositório e, ao finalizar, **enviar o link do seu repositório** com a solução para este link: [Formulário](https://forms.gle/KKD7yn6nCUzKFbrX9).
 
 ## Restrições
-- **Não utilizar IA** durante o desenvolvimento. O propósito é testar seu conhecimento e habilidades, não do ChatGPT.
+- **Não utilizar IA** durante o desenvolvimento. O propósito é testar seu conhecimento e habilidades com Rails.
 - **Não adicionar gems** além das já listadas no projeto, **exceto** gems de apoio como **`faraday`** ou **`pagy`**.
 - **Não remover** gems do projeto ou alterar o banco de dados (SQLite).
 
