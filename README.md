@@ -18,7 +18,7 @@ O time deve:
 
 ## Entrega
 - **Data limite:** até **meia-noite do segunda-feira 24/08/26**.
-- Você deve **fazer um fork** deste repositório e, ao finalizar, **enviar o link do seu repositório** com a solução para para parceriacom@iuupi.com.br.
+- Você deve **fazer um fork** deste repositório e, ao finalizar, **enviar o link do seu repositório** com a solução para parceriacom@iuupi.com.br.
 
 ## Restrições
 - **Não utilizar IA** durante o desenvolvimento. O propósito é testar seu conhecimento e habilidades com Rails.
